@@ -23,7 +23,6 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            // подписывать будем позже, для теста debug APK
         }
     }
 
